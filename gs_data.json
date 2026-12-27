@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T17:40:34.625767+00:00",
+  "updated_at": "2026-12-27T15:09:31.282093+00:00",
   "author_id": "lJydfDEAAAAJ",
   "name": "Peng Jin",
   "affiliation": "Ningbo University, DHU, NUS, SMU",
-  "citedby": 99,
-  "citedby5y": 99,
+  "citedby": 101,
+  "citedby5y": 101,
   "hindex": 5,
   "hindex5y": 5,
   "i10index": 2,
@@ -35,7 +35,7 @@
       "authors": "",
       "venue": "IEEE Sensors Journal, 2025",
       "year": "2025",
-      "citations": 5,
+      "citations": 4,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lJydfDEAAAAJ&citation_for_view=lJydfDEAAAAJ%3AWF5omc3nYNoC"
     },
     {
@@ -71,7 +71,7 @@
       "authors": "",
       "venue": "Sustainability 15 (2), 1268, 2023",
       "year": "2023",
-      "citations": 42,
+      "citations": 45,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=lJydfDEAAAAJ&citation_for_view=lJydfDEAAAAJ%3A2osOgNQ5qMEC"
     },
     {
